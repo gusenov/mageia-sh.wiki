@@ -1,0 +1,6 @@
+- [Mageia wiki](https://wiki.mageia.org/)
+   - [Software management](https://wiki.mageia.org/en/Software_management)
+   - [Ways to install programs](https://wiki.mageia.org/en/Ways_to_install_programs)
+   - [URPMI](https://wiki.mageia.org/en/URPMI)
+   - [Using DNF](https://wiki.mageia.org/en/Using_DNF)
+   - [Removing packages](https://wiki.mageia.org/en/Removing_packages)
